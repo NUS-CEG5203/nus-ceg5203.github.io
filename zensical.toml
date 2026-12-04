@@ -1,0 +1,45 @@
+[project]
+site_name = "CEG5203 Assignments"
+site_url = "https://nus-ceg5203.github.io/assignments"
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+# Visualisation guides are reached only via the Visualisations Index page
+not_in_nav = """
+/Visualisations/cache.md
+/Visualisations/interrupt.md
+/Visualisations/multithread.md
+/Visualisations/dataparallel.md
+/Visualisations/systolic.md
+/Visualisations/opencl.md
+"""
+
+[project.theme]
+variant = "classic"
+custom_dir = "overrides"
+features = ["content.tooltips"]
+
+[project.theme.font]
+text = "Merriweather"
+
+[project.theme.palette]
+scheme = "nus"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+pymdownx.arithmatex.generic = true
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets = {}
+pymdownx.superfences = {}
+pymdownx.details = {}
+pymdownx.blocks.caption = {}
+pymdownx.tabbed.alternate_style = true
